@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Confidence-Aware AI Healthcare Symptom Checker — a conversational health awareness assistant that provides ranked possible conditions with confidence levels." />
+  <title>Confidence-Aware AI Healthcare Symptom Checker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════ HEADER ════════════════════ -->
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="header-brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm-7 14H8v-2h4v2zm1-4H8v-2h5v2zm-2-4V7h2v2h2v2h-2v2h-2v-2H9V9h2z"/>
+          </svg>
+        </div>
+        <div>
+          <h1 class="brand-title">HealthCheck AI</h1>
+          <p class="brand-sub">Confidence-Aware Symptom Checker</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <span class="privacy-badge" title="No personal data is stored permanently">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="13" height="13">
+            <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/>
+          </svg>
+          Privacy Protected
+        </span>
+        <button id="btn-new-session" class="btn-new-session" title="Start a new session and clear chat">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="15" height="15">
+            <path d="M17.65 6.35A7.958 7.958 0 0 0 12 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08A5.99 5.99 0 0 1 12 18c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/>
+          </svg>
+          New Session
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══════════════════ DISCLAIMER BANNER ════════════════════ -->
+  <div class="disclaimer-banner" role="alert">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="15" height="15" aria-hidden="true">
+      <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/>
+    </svg>
+    <span><strong>For awareness only.</strong> This tool does not provide medical diagnoses or replace professional medical advice. Always consult a qualified healthcare provider.</span>
+  </div>
+
+  <!-- ═══════════════════ MAIN CHAT AREA ════════════════════ -->
+  <main class="chat-container" role="main">
+    <div id="chat-messages" class="chat-messages" aria-live="polite" aria-label="Chat conversation">
+      <!-- Messages are injected here by chatbot.js -->
+    </div>
+  </main>
+
+  <!-- ═══════════════════ INPUT BAR ════════════════════ -->
+  <footer class="input-bar-wrapper">
+    <div class="input-bar">
+      <textarea
+        id="user-input"
+        class="user-input"
+        placeholder="Describe your symptoms… e.g. I have a fever, headache and sore throat"
+        rows="1"
+        maxlength="1000"
+        aria-label="Type your symptoms here"
+      ></textarea>
+      <button id="btn-send" class="btn-send" aria-label="Send message" title="Send">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+        </svg>
+      </button>
+    </div>
+    <p class="input-hint">Press <kbd>Enter</kbd> to send &bull; <kbd>Shift + Enter</kbd> for a new line</p>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
